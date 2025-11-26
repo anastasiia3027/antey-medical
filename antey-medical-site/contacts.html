@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Контакти – ANTEY MEDICAL</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <img src="img/logo-text.png" height="48">
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="articles.html">Статті</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li><a href="partner.html">Стати партнером</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="container">
+    <h1>Контакти</h1>
+
+    <p><strong>Email:</strong> info@antey-medical.com</p>
+    <p><strong>Телефон:</strong> +38 (000) 000-00-00</p>
+    <p><strong>Адреса:</strong> Україна</p>
+
+    <h2>Зворотній зв’язок</h2>
+
+    <form style="max-width:430px;">
+      <input type="text" placeholder="Ваше ім’я" style="padding:12px; width:100%; margin-bottom:12px;">
+      <input type="email" placeholder="Ваш email" style="padding:12px; width:100%; margin-bottom:12px;">
+      <textarea placeholder="Ваше повідомлення" style="padding:12px; width:100%; height:120px;"></textarea>
+      <button class="btn" style="margin-top:12px;">Надіслати</button>
+    </form>
+
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> ANTEY MEDICAL LLC. Всі права захищено.
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  function revealOnScroll() {
+    reveals.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) el.classList.add('active');
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

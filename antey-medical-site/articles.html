@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Статті – ANTEY MEDICAL</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <img src="img/logo-text.png" height="48">
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="articles.html">Статті</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li><a href="partner.html">Стати партнером</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="container">
+    <h1>Статті та новини</h1>
+
+    <div class="grid-3">
+      <div class="card reveal">
+        <h3>Як обрати медичні рукавички</h3>
+        <p>Огляд матеріалів і видів рукавичок для різних відділень.</p>
+      </div>
+      <div class="card reveal">
+        <h3>Контроль інфекцій</h3>
+        <p>Як забезпечити безпечне середовище в операційних.</p>
+      </div>
+      <div class="card reveal">
+        <h3>Системи інфузії</h3>
+        <p>На що звернути увагу при закупівлі інфузійних систем.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> ANTEY MEDICAL LLC.
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  function revealOnScroll() {
+    reveals.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) el.classList.add('active');
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

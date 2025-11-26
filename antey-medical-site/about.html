@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Про нас – ANTEY MEDICAL</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <img src="img/logo-text.png" height="48">
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="articles.html">Статті</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li><a href="partner.html">Стати партнером</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="container">
+    <h1>Про компанію</h1>
+    <p>ANTEY MEDICAL – українська компанія, що займається постачанням медичного обладнання та витратних матеріалів.</p>
+    <p>Ми співпрацюємо з клініками, лікарнями, приватними кабінетами та лабораторіями по всій Україні.</p>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> ANTEY MEDICAL LLC.
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  function revealOnScroll() {
+    reveals.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) el.classList.add('active');
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

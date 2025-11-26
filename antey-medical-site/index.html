@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ANTEY MEDICAL – Медичні рішення для клінік</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <img src="img/logo-text.png" height="48">
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="articles.html">Статті</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li><a href="partner.html">Стати партнером</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero reveal">
+  <div class="container hero-grid">
+    <div>
+      <h1>ANTEY MEDICAL – медичні рішення для сучасних клінік</h1>
+      <p>Постачання медичного обладнання та витратних матеріалів. Надійні виробники, контроль якості та сервіс.</p>
+
+      <a href="partner.html" class="btn">Стати партнером</a>
+      <a href="contacts.html" class="btn-outline" style="margin-left:12px;">Зв’язатися з нами</a>
+    </div>
+
+    <div style="text-align:center;">
+      <img src="img/logo-symbol.png" style="max-width:80%;">
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="container">
+    <h2>Наші напрямки</h2>
+
+    <div class="grid-3">
+      <div class="card reveal">
+        <h3>Обладнання</h3>
+        <p>Сучасне обладнання для діагностики та процедур.</p>
+      </div>
+
+      <div class="card reveal">
+        <h3>Витратні матеріали</h3>
+        <p>Надійні вироби для медичних кабінетів та лікарень.</p>
+      </div>
+
+      <div class="card reveal">
+        <h3>Меблі</h3>
+        <p>Медичні меблі для всіх типів закладів.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="container">
+    <h2>Про компанію</h2>
+    <p>Ми забезпечуємо клініки, лікарні та приватні медичні кабінети якісною медичною продукцією.</p>
+    <ul>
+      <li>Швидка логістика по всій Україні</li>
+      <li>Офіційні гарантії та підтримка</li>
+      <li>Консультації та допомога у тендерах</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> ANTEY MEDICAL LLC. Всі права захищено.
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  function revealOnScroll() {
+    reveals.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) el.classList.add('active');
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

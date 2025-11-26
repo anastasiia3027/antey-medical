@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Стати партнером – ANTEY MEDICAL</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <img src="img/logo-text.png" height="48">
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="articles.html">Статті</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        <li><a href="partner.html">Стати партнером</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="container">
+    <h1>Стати партнером</h1>
+    <p>Заповніть форму та наша команда зв’яжеться з вами.</p>
+
+    <form style="max-width:450px;">
+      <input type="text" placeholder="Назва компанії" style="padding:12px; width:100%; margin-bottom:12px;">
+      <input type="text" placeholder="Місто" style="padding:12px; width:100%; margin-bottom:12px;">
+      <input type="text" placeholder="Контактна особа" style="padding:12px; width:100%; margin-bottom:12px;">
+      <input type="tel" placeholder="Телефон" style="padding:12px; width:100%; margin-bottom:12px;">
+      <input type="email" placeholder="Email" style="padding:12px; width:100%; margin-bottom:12px;">
+      <textarea placeholder="Ваш запит" style="padding:12px; width:100%; height:120px;"></textarea>
+
+      <button class="btn" style="margin-top:12px;">Надіслати заявку</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> ANTEY MEDICAL LLC.
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  function revealOnScroll() {
+    reveals.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) el.classList.add('active');
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
